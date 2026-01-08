@@ -1,7 +1,7 @@
 defmodule Lumis.MixProject do
   use Mix.Project
 
-  @source_url "https://github.com/lumis-sh/lumis-elixir"
+  @source_url "https://github.com/leandrocp/lumis-elixir"
   @version "0.0.1"
 
   def project do
@@ -15,7 +15,7 @@ defmodule Lumis.MixProject do
       deps: deps(),
       name: "Lumis",
       homepage_url: @source_url,
-      description: "Syntax highlighter powered by Tree-sitter and Neovim themes."
+      description: "WIP"
     ]
   end
 
